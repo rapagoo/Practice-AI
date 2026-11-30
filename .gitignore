@@ -1,0 +1,7 @@
+*.pt
+*.keras
+runs/
+datasets/*/
+.ipynb_checkpoints/
+__pycache__/
+.venv/
