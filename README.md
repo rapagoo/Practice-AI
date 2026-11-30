@@ -7,7 +7,7 @@ Python 기초에서 시작해 pandas, scikit-learn, TensorFlow를 거쳐 YOLO로
 - 환경: Jupyter Notebook, Python 3, WSL2(GPU), Jetson Nano, TOPST AI-G(예정)
 - 라이브러리: pandas, matplotlib·seaborn, scikit-learn, TensorFlow/Keras, PyTorch, Ultralytics YOLO, OpenCV, MediaPipe, PySide6
 
-> KCCI 수업 실습을 따라 작성한 코드가 바탕입니다. 노트북 안의 공공 API 키는 `YOUR_API_KEY`로 바꿔 두었습니다. 모델 가중치(`.pt`, `.keras`)와 이미지 데이터셋은 용량 때문에 넣지 않았습니다.
+> KCCI 수업 실습을 따라 작성한 코드가 바탕입니다. 노트북 안의 공공 API 키는 `YOUR_API_KEY`로 바꿔 두었습니다. 모델 가중치(`.pt`, `.keras`)와 이미지 데이터셋은 용량 때문에 넣지 않았습니다. 강사 배포 코드는 `reference/`에 따로 두었습니다.
 
 ## 실습 목록
 
@@ -43,6 +43,12 @@ Python 기초에서 시작해 pandas, scikit-learn, TensorFlow를 거쳐 YOLO로
 ### 03_topst_ai_g
 
 TOPST AI-G 보드로 진행하는 2주 온디바이스 AI 수업 실습을 일차별로 기록할 예정입니다. 이 수업에서 만드는 프로젝트는 별도 Project 리포로 관리합니다.
+
+### reference: 강사 제공 코드
+
+| 폴더 | 내용 |
+|---|---|
+| [reference/python_tcp](reference/python_tcp) | Jetson Nano에서 쓴 Python 소켓 서버·클라이언트(스레드로 송수신 분리), YOLOv8n으로 웹캠 속 사람 수를 세는 `person_count.py`, 센 값을 IoT 서버로 보내는 `person_count_client.py` |
 
 ## 배운 점
 
