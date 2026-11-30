@@ -7,7 +7,7 @@ Python 기초에서 시작해 pandas, scikit-learn, TensorFlow를 거쳐 YOLO로
 - 환경: Jupyter Notebook, Python 3, WSL2(GPU), Jetson Nano, TOPST AI-G(예정)
 - 라이브러리: pandas, matplotlib·seaborn, scikit-learn, TensorFlow/Keras, PyTorch, Ultralytics YOLO, OpenCV, MediaPipe, PySide6
 
-> KCCI 수업 실습을 따라 작성한 코드가 바탕입니다. 노트북 안의 공공 API 키는 `YOUR_API_KEY`로 바꿔 두었습니다. 모델 가중치(`.pt`, `.keras`)와 이미지 데이터셋은 용량 때문에 넣지 않았습니다. 강사 배포 코드는 `reference/`에 따로 두었습니다.
+> KCCI 수업 실습을 따라 작성한 코드가 바탕입니다. 노트북 안의 공공 API 키는 `YOUR_API_KEY`로 바꿔 두었습니다. 모델 가중치(`.pt`, `.keras`)와 이미지 데이터셋은 용량 때문에 넣지 않았습니다. 노트북은 실행 결과(출력)를 지우고 코드와 설명만 남겼습니다. 강사 배포 코드는 `reference/`에 따로 두었습니다.
 
 ## 실습 목록
 
